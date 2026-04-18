@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\healthdataapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:healthdataapi2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T03:01:41.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HealthDataAPI2",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\HealthDataAPI2.csproj",
+              "RelativeDocumentMoniker": "HealthDataAPI2.csproj",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\HealthDataAPI2.csproj",
+              "RelativeToolTip": "HealthDataAPI2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-18T02:50:17.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

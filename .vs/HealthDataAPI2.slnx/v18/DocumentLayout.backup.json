@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\models\\healthdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:models\\healthdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|e:\\datn\\healthdataapi2\\healthdataapi2\\controllers\\healthdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE5DE8E-DD13-423B-8EA5-D29C390CF552}|HealthDataAPI2.csproj|solutionrelative:controllers\\healthdatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-18T02:30:47.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwCsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T02:30:16.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HealthDataController.cs",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Controllers\\HealthDataController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HealthDataController.cs",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Controllers\\HealthDataController.cs",
+              "RelativeToolTip": "Controllers\\HealthDataController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T02:28:57.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HealthData.cs",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Models\\HealthData.cs",
+              "RelativeDocumentMoniker": "Models\\HealthData.cs",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Models\\HealthData.cs",
+              "RelativeToolTip": "Models\\HealthData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T02:27:59.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "E:\\datn\\HealthDataAPI2\\HealthDataAPI2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T02:23:29.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
